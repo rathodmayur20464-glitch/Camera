@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer badge -->
+    <path
+        android:pathData="M3.5,6.5h17a1.5,1.5 0 0,1 1.5,1.5v8a1.5,1.5 0 0,1 -1.5,1.5h-17a1.5,1.5 0 0,1 -1.5,-1.5v-8a1.5,1.5 0 0,1 1.5,-1.5z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+    <!-- I -->
+    <path
+        android:pathData="M6.5,9.5v5"
+        android:strokeWidth="1.7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- S -->
+    <path
+        android:pathData="M13.2,10.2c0,-0.6 -0.7,-1 -1.5,-1s-1.5,0.4 -1.5,1.1c0,0.8 0.8,1.1 1.6,1.3c0.8,0.2 1.5,0.5 1.5,1.3c0,0.8 -0.7,1.2 -1.6,1.2s-1.6,-0.4 -1.6,-1"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- O -->
+    <path
+        android:pathData="M17.5,9.4a2.2,2.6 0 1,0 0,5.2a2.2,2.6 0 1,0 0,-5.2z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+</vector>
